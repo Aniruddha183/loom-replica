@@ -1,0 +1,8 @@
+{
+  "name": "Loom Replica",
+  "description": "A high-fidelity screen and camera recorder with a modern crystal glass aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
